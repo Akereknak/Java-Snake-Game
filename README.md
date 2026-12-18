@@ -41,7 +41,7 @@ a lot of fun building. Pls give it a try, its quite fun (and very addicting).
 
 ## Play the Game
 
-1. Download `SnakeGame.jar` from the Releases section.
+1. [Download SnakeGame.jar](https://github.com/Akereknak/Java-Snake-Game/releases/latest)
 2. Open a terminal in the download directory.
 3. Run `java -jar SnakeGame.jar`.
 
