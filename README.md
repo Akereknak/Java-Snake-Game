@@ -1,7 +1,7 @@
 
 # Snake Game
 
-A Java implementation of Snake 
+A Java implementation of the Snake Game
 
 It is not the most impressive thing in the world, but is a small project that I had
 a lot of fun building. Pls give it a try, its quite fun (and very addicting). 
